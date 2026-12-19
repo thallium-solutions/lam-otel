@@ -39,12 +39,12 @@ migration notes.
 
 ## Installation
 
-`@lam/otel` requires `lamc` 3.0 or newer. Add it to the `[dependencies]` of
+`@lam/otel` requires `lamc` 5.0 or newer (`>=5.0, <6`). Add it to the `[dependencies]` of
 your project's `lamlib.toml`:
 
 ```toml
 [dependencies]
-"@lam/otel" = { git = "https://github.com/thallium-solutions/lam-otel.git", ref = "1.1.3" }
+"@lam/otel" = { git = "https://github.com/thallium-solutions/lam-otel.git", ref = "1.2.0" }
 ```
 
 and install it:
